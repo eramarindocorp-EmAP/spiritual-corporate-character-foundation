@@ -1,0 +1,535 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#071a36">
+<meta name="description" content="E-book Eramarindo Corporation: refleksi perjalanan, iman, integritas, persaudaraan, dan fondasi karakter berlandaskan Yesaya 61.">
+<title>ERAMARINDO — The Journey of Faith, Integrity & Brotherhood</title>
+<style>
+:root{
+  --navy:#071a36;--navy2:#0b2a52;--blue:#174a82;--gold:#c7a45b;--gold2:#ead6a2;
+  --ink:#1c2735;--muted:#667284;--paper:#fbfaf7;--line:#e7e0d2;--white:#fff;
+  --shadow:0 18px 55px rgba(4,18,39,.12);--body:17px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:90px}
+body{margin:0;background:#f0eee9;color:var(--ink);font:var(--body)/1.78 Georgia,"Times New Roman",serif}
+a{color:#174a82}
+button,input{font:inherit}
+.topbar{position:sticky;top:0;z-index:20;background:rgba(7,26,54,.96);backdrop-filter:blur(12px);color:#fff;border-bottom:1px solid rgba(234,214,162,.35)}
+.topbar-inner{max-width:1380px;margin:auto;padding:10px 22px;display:flex;align-items:center;gap:18px}
+.brand{display:flex;align-items:center;gap:11px;min-width:220px;text-decoration:none;color:#fff}
+.brand img{width:38px;height:38px;object-fit:contain;border-radius:50%;border:1px solid var(--gold);background:#0b2a52;padding:1px}
+.brand strong{font:700 13px/1.3 Arial,sans-serif;letter-spacing:.12em}
+.brand small{display:block;color:var(--gold2);font:10px Arial,sans-serif;letter-spacing:.08em;margin-top:3px}
+.tools{margin-left:auto;display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.tool-btn{border:1px solid rgba(234,214,162,.45);border-radius:999px;background:transparent;color:#fff;padding:7px 12px;cursor:pointer;font:12px Arial,sans-serif}
+.tool-btn:hover,.tool-btn:focus{background:rgba(234,214,162,.15);outline:2px solid transparent}
+.hero{background:radial-gradient(circle at 50% 10%,#1f5289 0,#0b2a52 38%,#06152d 100%);color:#fff;padding:42px 20px 58px;overflow:hidden;position:relative}
+.hero:before{content:"";position:absolute;inset:0;background:linear-gradient(120deg,transparent 0 65%,rgba(199,164,91,.1));pointer-events:none}
+.hero-inner{max-width:1180px;margin:auto;display:grid;grid-template-columns:minmax(280px, .9fr) 1.1fr;gap:52px;align-items:center;position:relative}
+.cover-wrap{max-width:470px;margin:auto;position:relative}
+.cover-wrap img{width:100%;display:block;border:1px solid rgba(234,214,162,.65);border-radius:9px;box-shadow:0 25px 65px rgba(0,0,0,.42)}
+.hero-copy .eyebrow{font:700 11px Arial,sans-serif;letter-spacing:.24em;text-transform:uppercase;color:var(--gold2)}
+.hero h1{font:700 clamp(31px,4vw,54px)/1.1 Georgia,serif;letter-spacing:.01em;margin:16px 0 15px;color:#fff}
+.hero h1 span{color:var(--gold2)}
+.hero-sub{font-size:18px;line-height:1.6;color:#e6edf6;max-width:620px}
+.hero-meta{display:flex;flex-wrap:wrap;gap:9px;margin:24px 0}
+.pill{border:1px solid rgba(234,214,162,.45);border-radius:999px;padding:6px 12px;color:#f8e9bf;font:11px Arial,sans-serif;letter-spacing:.06em}
+.hero-quote{border-left:3px solid var(--gold);padding:5px 0 5px 18px;margin-top:28px;color:#fff;font-style:italic;font-size:19px}
+.hero-quote small{display:block;font:11px Arial,sans-serif;color:var(--gold2);margin-top:9px;letter-spacing:.12em;text-transform:uppercase}
+.page-shell{max-width:1380px;margin:34px auto 90px;padding:0 20px;display:grid;grid-template-columns:260px minmax(0,900px);gap:34px;align-items:start}
+.sidebar{position:sticky;top:82px;background:#fff;border:1px solid var(--line);border-radius:16px;padding:20px 18px;box-shadow:0 10px 30px rgba(0,0,0,.04);max-height:calc(100vh - 100px);overflow:auto}
+.sidebar h2{font:700 12px Arial,sans-serif;letter-spacing:.15em;color:var(--navy);margin:0 0 12px;text-transform:uppercase}
+.sidebar input{width:100%;padding:9px 10px;border:1px solid var(--line);border-radius:8px;font:13px Arial,sans-serif;margin:0 0 12px}
+.toc{list-style:none;padding:0;margin:0}
+.toc li{margin:2px 0}
+.toc a{display:block;text-decoration:none;color:#455266;font:13px/1.45 Arial,sans-serif;padding:7px 9px;border-radius:7px}
+.toc a:hover,.toc a.active{background:#f4f0e6;color:#102d51}
+.main{min-width:0}
+.paper{background:var(--paper);border:1px solid #e6e0d6;border-radius:18px;box-shadow:var(--shadow);overflow:hidden}
+.chapter{padding:48px clamp(22px,5vw,68px);border-bottom:1px solid var(--line)}
+.chapter:last-child{border-bottom:0}
+.kicker{font:700 10px Arial,sans-serif;text-transform:uppercase;letter-spacing:.2em;color:#9b7a35;margin-bottom:8px}
+h2.chapter-title{font:700 clamp(26px,3.4vw,38px)/1.15 Georgia,serif;color:var(--navy);margin:0 0 20px}
+h3{font:700 21px/1.3 Georgia,serif;color:#17385e;margin:28px 0 10px}
+h4{font:700 15px Arial,sans-serif;color:#17385e;margin:22px 0 8px}
+p{margin:0 0 15px}
+.lead{font-size:20px;line-height:1.65;color:#37465a}
+.rule{width:72px;height:3px;background:linear-gradient(90deg,var(--gold),#f0dfb5);margin:22px 0}
+.callout{background:#f5f1e7;border-left:4px solid var(--gold);padding:18px 21px;border-radius:0 10px 10px 0;margin:22px 0;color:#29374b}
+.callout strong{color:#15365c}
+.scripture{background:#0c2b52;color:#f8f3e9;border-radius:12px;padding:21px 24px;margin:24px 0}
+.scripture p{font-size:19px;font-style:italic;margin:0}
+.scripture small{display:block;margin-top:10px;color:#e5ce91;font:11px Arial,sans-serif;letter-spacing:.1em;text-transform:uppercase}
+.two-col{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin:20px 0}
+.value-card{background:#fff;border:1px solid var(--line);border-radius:12px;padding:18px}
+.value-card b{display:block;font:700 13px Arial,sans-serif;letter-spacing:.07em;color:#15365c;margin-bottom:7px}
+.value-card p{font-size:15px;margin:0;color:#526073}
+.numbered{counter-reset:item;list-style:none;margin:18px 0;padding:0}
+.numbered li{counter-increment:item;position:relative;padding:0 0 13px 44px;margin:0 0 13px;border-bottom:1px solid #eee8dc}
+.numbered li:before{content:counter(item,decimal-leading-zero);position:absolute;left:0;top:0;color:#a27b2e;font:700 12px Arial,sans-serif;letter-spacing:.06em}
+.photo-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:15px;margin:24px 0}
+.photo{margin:0;background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden;box-shadow:0 8px 22px rgba(0,0,0,.05)}
+.photo img{width:100%;height:auto;max-height:min(78vh,760px);object-fit:contain;object-position:center;display:block;background:#e9e6df;cursor:zoom-in}
+.photo.wide{grid-column:1/-1}
+.photo.wide img{height:auto;max-height:min(78vh,760px);object-fit:contain}
+.photo figcaption{padding:12px 14px 14px;font:12px/1.55 Arial,sans-serif;color:#536174}
+.photo figcaption strong{display:block;color:#17385e;font-size:13px;margin-bottom:3px}
+.profile{display:grid;grid-template-columns:190px 1fr;gap:22px;align-items:center;margin:24px 0;background:#f6f3eb;padding:18px;border-radius:14px}
+.profile img{width:100%;height:auto;max-height:360px;object-fit:contain;object-position:center;border-radius:10px;background:#e3e1dc}
+.profile strong{color:#12345a}
+.timeline{border-left:2px solid #d8c18c;margin:26px 0 18px 9px;padding-left:23px}
+.timeline-item{position:relative;margin:0 0 24px}
+.timeline-item:before{content:"";position:absolute;left:-30px;top:5px;width:12px;height:12px;border-radius:50%;background:var(--gold);border:3px solid #f8f5ed}
+.timeline-item b{font:700 14px Arial,sans-serif;color:#17385e}
+.timeline-item p{margin:5px 0 0;color:#536174}
+.table-wrap{overflow:auto;margin:18px 0}
+table{width:100%;border-collapse:collapse;font-size:14px;line-height:1.5}
+th,td{border:1px solid #e4dece;padding:11px 12px;text-align:left;vertical-align:top}
+th{background:#102d51;color:#fff;font:700 12px Arial,sans-serif;letter-spacing:.03em}
+td:first-child{font-weight:700;color:#18395d}
+.checklist{list-style:none;padding:0;margin:18px 0}
+.checklist li{padding:8px 0 8px 30px;position:relative;border-bottom:1px dashed #e6dfd1}
+.checklist li:before{content:"✓";position:absolute;left:2px;color:#9a762f;font-weight:bold}
+.prayer{padding:28px;border:1px solid #d9c18b;border-radius:14px;background:linear-gradient(145deg,#fffdf8,#f4efe1);font-style:italic}
+.prayer p:last-child{margin-bottom:0}
+.signature{margin-top:32px;padding-top:22px;border-top:1px solid var(--line);text-align:center}
+.signature b{font:700 13px Arial,sans-serif;letter-spacing:.13em;color:#15365c}
+.footer{background:#071a36;color:#e5eaf1;text-align:center;padding:34px 18px}
+.footer strong{color:#e8d39b;font:700 14px Arial,sans-serif;letter-spacing:.12em}
+.footer p{font:12px/1.7 Arial,sans-serif;color:#bec9d8;margin:9px auto 0;max-width:700px}
+.note{font:12px/1.6 Arial,sans-serif;color:#758092;background:#f1efe9;border-radius:9px;padding:13px 15px;margin:18px 0}
+.backtop{display:inline-block;margin-top:15px;color:#e8d39b;text-decoration:none;font:12px Arial,sans-serif}
+body.night{--paper:#101c2d;--ink:#e8edf4;--muted:#aab7c7;--line:#2b3b50;background:#081323;color:#e8edf4}
+body.night .paper,body.night .sidebar,body.night .value-card,body.night .photo{background:#101c2d;border-color:#2b3b50}
+body.night h2.chapter-title,body.night h3,body.night h4,body.night .sidebar h2,body.night .photo figcaption strong,body.night .value-card b{color:#e6d19a}
+body.night .sidebar a,body.night .value-card p,body.night .photo figcaption,body.night .timeline-item p{color:#c2cbd8}
+body.night .callout,body.night .profile,body.night .note{background:#17283e;color:#e6edf5}
+body.night td{border-color:#2b3b50}
+body.night td:first-child{color:#e6d19a}
+body.night th{background:#193a60}
+body.night .prayer{background:#17283e;border-color:#9b7a35}
+body.night .hero{border-bottom:1px solid #344c6a}
+@media(max-width:980px){
+ .page-shell{grid-template-columns:1fr;gap:16px;margin-top:18px}
+ .sidebar{position:relative;top:auto;max-height:none}
+ .toc{display:grid;grid-template-columns:repeat(2,minmax(0,1fr))}
+ .hero-inner{grid-template-columns: minmax(220px,.8fr) 1.2fr;gap:28px}
+}
+@media(max-width:650px){
+ .topbar-inner{padding:9px 12px;gap:8px}
+ .brand{min-width:0}.brand strong{font-size:11px}.brand small{font-size:9px}
+ .tools{gap:5px}.tool-btn{font-size:11px;padding:7px 9px}
+ .hero{padding:27px 16px 38px}
+ .hero-inner{grid-template-columns:1fr;gap:28px}
+ .cover-wrap{max-width:330px}
+ .hero-copy{text-align:center}
+ .hero-copy .hero-quote{text-align:left}
+ .hero-meta{justify-content:center}
+ .page-shell{padding:0 10px}
+ .chapter{padding:34px 21px}
+ .two-col,.photo-grid{grid-template-columns:1fr}
+ .photo.wide{grid-column:auto}
+ .photo img,.photo.wide img{height:auto;max-height:75vh;object-fit:contain}
+ .profile{grid-template-columns:120px 1fr;gap:13px;padding:12px}
+ .profile img{height:auto;max-height:260px;object-fit:contain}
+ .toc{grid-template-columns:1fr}
+}
+@media print{
+ body{background:#fff;color:#111;font-size:11pt}
+ .topbar,.sidebar,.tools,.backtop{display:none!important}
+ .hero{background:#fff;color:#111;padding:0 0 25px}
+ .hero-inner{display:block}
+ .cover-wrap{max-width:420px;margin:0 auto 22px}
+ .hero-copy{text-align:center;color:#111}
+ .hero h1,.hero-sub,.hero-quote{color:#111}
+ .hero-meta{justify-content:center}
+ .page-shell{display:block;margin:0;padding:0;max-width:none}
+ .paper{box-shadow:none;border:0;border-radius:0}
+ .chapter{padding:22px 0;break-inside:auto}
+ .photo,.value-card,.callout,.scripture{break-inside:avoid}
+ .photo img{height:auto;max-height:75vh;object-fit:contain}
+ .footer{background:#fff;color:#111;border-top:1px solid #aaa}
+ .footer strong,.footer p{color:#111}
+ a{color:#111;text-decoration:none}
+}
+
+/* PHOTO INTEGRITY: show complete original frames; never crop documentary photos */
+.photo, .photo.wide { overflow: visible; }
+.photo img, .photo.wide img { width:100%; height:auto !important; max-height:min(78vh, 760px); object-fit:contain !important; object-position:center center !important; }
+.profile img { width:100%; height:auto !important; max-height:360px; object-fit:contain !important; object-position:center center !important; }
+@media (max-width:650px) { .photo img, .photo.wide img { max-height:75vh; } .profile img { max-height:280px; } }
+@media print { .photo img, .photo.wide img { max-height:260px; } .profile img { max-height:240px; } }
+</style>
+</head>
+<body>
+<header class="topbar" id="top">
+ <div class="topbar-inner">
+  <a class="brand" href="#top" aria-label="Kembali ke awal">
+   <img src="assets/logo.webp" alt="Identitas visual EmAP">
+   <span><strong>ERAMARINDO CORPORATION</strong><small>SPIRITUAL &amp; CORPORATE CHARACTER</small></span>
+  </a>
+  <div class="tools" aria-label="Alat baca">
+   <button class="tool-btn" id="smaller" type="button" aria-label="Perkecil huruf">A−</button>
+   <button class="tool-btn" id="larger" type="button" aria-label="Perbesar huruf">A+</button>
+   <button class="tool-btn" id="night" type="button">Mode malam</button>
+   <button class="tool-btn" onclick="window.print()" type="button">Cetak / PDF</button>
+  </div>
+ </div>
+</header>
+
+<section class="hero" aria-labelledby="book-title">
+ <div class="hero-inner">
+  <div class="cover-wrap">
+   <img src="assets/cover.webp" alt="Sampul ERAMARINDO Spiritual & Corporate Character Foundation — Official Master Book, Yesaya 61">
+  </div>
+  <div class="hero-copy">
+   <div class="eyebrow">E-BOOK • EDISI 1.0 • 2026</div>
+   <h1 id="book-title">THE JOURNEY OF <span>FAITH, INTEGRITY</span> &amp; BROTHERHOOD</h1>
+   <p class="hero-sub">Refleksi perjalanan, perjuangan, persaudaraan, dan persiapan keluarga besar Eramarindo Corporation — berlandaskan nilai-nilai pemulihan dan pelayanan dalam Yesaya 61.</p>
+   <div class="hero-meta">
+    <span class="pill">2018–2026</span><span class="pill">YESAYA 61</span><span class="pill">EMAP</span><span class="pill">EDISI DIGITAL</span>
+   </div>
+   <div class="hero-quote">
+    “Dipulihkan untuk memulihkan. Dibentuk untuk melayani. Dipercaya untuk menjaga amanah.”
+    <small>Fondasi iman dan karakter Eramarindo</small>
+   </div>
+  </div>
+ </div>
+</section>
+
+<div class="page-shell">
+ <aside class="sidebar" aria-label="Daftar isi">
+  <h2>Daftar Isi</h2>
+  <input type="search" id="toc-search" placeholder="Cari bab atau topik…" aria-label="Cari daftar isi">
+  <ul class="toc" id="toc">
+   <li><a href="#pengantar">Pengantar</a></li>
+   <li><a href="#bab1">01 · Makna Perjalanan</a></li>
+   <li><a href="#bab2">02 · Galeri Perjuangan</a></li>
+   <li><a href="#bab3">03 · Yesaya 61</a></li>
+   <li><a href="#bab4">04 · Fondasi Karakter</a></li>
+   <li><a href="#bab5">05 · Brotherhood</a></li>
+   <li><a href="#bab6">06 · Kepemimpinan</a></li>
+   <li><a href="#bab7">07 · Integritas &amp; Tata Kelola</a></li>
+   <li><a href="#bab8">08 · Budaya &amp; Nilai Kerja</a></li>
+   <li><a href="#bab9">09 · Komitmen 30 Hari</a></li>
+   <li><a href="#bab10">10 · Deklarasi &amp; Doa</a></li>
+   <li><a href="#catatan">Catatan Dokumentasi</a></li>
+  </ul>
+ </aside>
+
+ <main class="main">
+  <article class="paper">
+   <section class="chapter" id="pengantar">
+    <div class="kicker">Halaman Pembuka</div>
+    <h2 class="chapter-title">Sebuah Perjalanan yang Tidak Dilupakan</h2>
+    <p class="lead">Ada perjalanan yang tidak hanya diukur dari tempat yang telah dicapai, tetapi juga dari siapa yang tetap menjaga hati, integritas, dan tanggung jawab sepanjang perjalanan itu.</p>
+    <div class="rule"></div>
+    <p>Buku digital ini disusun sebagai ruang refleksi bagi keluarga besar Eramarindo Corporation. Foto-foto yang disertakan mengingatkan kita pada pertemuan, koordinasi, pekerjaan lapangan, kebersamaan tim, pengalaman profesional, dan dukungan keluarga yang menjadi bagian dari cerita yang dibagikan.</p>
+    <p>Sejak 2018 hingga 2026, perjalanan Eramarindo telah melewati berbagai dinamika. Ada masa penuh semangat, masa penantian, masa pembelajaran, dan masa ketika rencana perlu ditata kembali. Tidak semua proses mudah; tidak semua harapan terwujud seketika. Namun, setiap proses dapat menjadi bahan evaluasi untuk membangun langkah yang lebih bertanggung jawab.</p>
+    <div class="scripture"><p>“Dipulihkan untuk memulihkan — dibentuk untuk melayani — dipercaya untuk menjaga amanah.”</p><small>Benang merah refleksi Yesaya 61</small></div>
+    <p>Tujuan buku ini bukan mengagungkan masa lalu atau menyatakan bahwa semua hal telah berjalan sempurna. Tujuannya adalah menghargai kontribusi, mengambil pelajaran, memperkuat integritas, dan menyiapkan masa depan melalui tindakan nyata.</p>
+    <div class="profile">
+     <img src="assets/portrait_field.webp" alt="Ferdynand Marthing dalam perlengkapan kerja lapangan">
+     <div><div class="kicker">Kepemimpinan &amp; Tanggung Jawab</div><h3 style="margin-top:0">Ferdynand Marthing</h3><p><strong>President Director &amp; Chairman</strong><br>ERAMARINDO CORPORATION</p><p style="font-size:14px;color:#627084">Kepemimpinan adalah amanah untuk memberi teladan, mendengarkan, mengambil keputusan dengan hikmat, dan bersedia mempertanggungjawabkan setiap tindakan.</p></div>
+    </div>
+    <div class="note"><strong>Catatan pembacaan:</strong> Periode 2018–2026 merupakan rentang refleksi yang diminta. Foto yang tersedia adalah dokumentasi terpilih, bukan arsip lengkap untuk setiap tahun. Keterangan tanggal hanya dicantumkan apabila terlihat pada foto atau tercermin pada nama berkas yang diberikan.</div>
+   </section>
+
+   <section class="chapter" id="bab1">
+    <div class="kicker">Bab 01 · Refleksi</div>
+    <h2 class="chapter-title">Makna Perjalanan 2018–2026</h2>
+    <p class="lead">Perjuangan bukan sekadar bertahan. Perjuangan juga berarti tetap memilih jalan yang benar ketika keadaan tidak mudah.</p>
+    <p>Dalam sebuah organisasi, perjalanan panjang dibentuk oleh banyak unsur: gagasan, tenaga, waktu, keterampilan, keputusan, dukungan keluarga, kerja sama, dan kepercayaan. Ada kontribusi yang terlihat jelas; ada pula yang berlangsung di balik layar. Setiap kontribusi patut dihargai secara adil dan berdasarkan kenyataan.</p>
+    <h3>Empat pelajaran dari perjalanan</h3>
+    <div class="two-col">
+     <div class="value-card"><b>01 · KETEKUNAN</b><p>Menjaga tanggung jawab saat hasil belum terlihat, tanpa mengabaikan evaluasi dan kenyataan.</p></div>
+     <div class="value-card"><b>02 · KERENDAHAN HATI</b><p>Bersedia belajar, menerima koreksi, mengakui keterbatasan, dan memperbaiki kesalahan.</p></div>
+     <div class="value-card"><b>03 · PERSAUDARAAN</b><p>Menghormati rekan seperjalanan, membangun komunikasi sehat, dan tidak saling menjatuhkan.</p></div>
+     <div class="value-card"><b>04 · TANGGUNG JAWAB</b><p>Mengubah niat baik menjadi pekerjaan yang terukur, sah, aman, dan dapat dipertanggungjawabkan.</p></div>
+    </div>
+    <h3>Garis waktu refleksi</h3>
+    <div class="timeline">
+     <div class="timeline-item"><b>Pengalaman dan bekal profesional</b><p>Dokumentasi terdahulu memperlihatkan pengalaman lapangan, koordinasi, serta perhatian pada keselamatan kerja. Pengalaman adalah bekal; setiap periode tetap harus dibaca sesuai bukti yang tersedia.</p></div>
+     <div class="timeline-item"><b>2018–2021 · Menjaga arah</b><p>Rentang refleksi untuk menilai kembali fondasi, komitmen, dan hal-hal yang perlu diperkuat. Dokumentasi foto yang tersedia tidak mencakup seluruh tahun dalam periode ini.</p></div>
+     <div class="timeline-item"><b>2022 · Semangat tim</b><p>Foto bertema “Commitment – Excellent – Trusted” menekankan rasa saling menghormati, percaya, dan peduli sebagai dasar kerja bersama.</p></div>
+     <div class="timeline-item"><b>2025 · Koordinasi dan kebersamaan</b><p>Arsip rapat Tanjung Priok bertanggal Senin, 17 Maret 2025, serta dokumentasi kebersamaan tim dan grup perusahaan menjadi pengingat pentingnya koordinasi.</p></div>
+     <div class="timeline-item"><b>2026 · Refleksi dan persiapan</b><p>Dokumentasi kebersamaan November 2026 menutup rangkaian arsip yang dibagikan. Fokus berikutnya adalah pembenahan, kesiapan, serta pelaksanaan rencana yang realistis.</p></div>
+    </div>
+    <div class="callout"><strong>Pesan utama:</strong> Kesetiaan tidak berarti membenarkan setiap tindakan. Kesetiaan yang matang berani mengingatkan ketika ada penyimpangan, menyelesaikan masalah dengan adil, dan tetap menghormati martabat manusia.</div>
+   </section>
+
+   <section class="chapter" id="bab2">
+    <div class="kicker">Bab 02 · Dokumentasi Visual</div>
+    <h2 class="chapter-title">Galeri Perjuangan &amp; Kebersamaan</h2>
+    <p class="lead">Foto-foto ini menjadi pengingat bahwa organisasi dibangun oleh manusia: mereka yang berdiskusi, bekerja, belajar, melayani, dan saling mendukung.</p>
+    <div class="photo-grid">
+     <figure class="photo wide"><img src="assets/meeting.webp" alt="Kolase koordinasi team kerja Eramarindo Jakarta Office Tanjung Priok, Senin 17 Maret 2025" loading="lazy"><figcaption><strong>Koordinasi Team Kerja — Tanjung Priok</strong>Dokumentasi rapat dan koordinasi tim Jakarta Office Tanjung Priok, Senin, 17 Maret 2025, sebagaimana tertulis pada kolase foto.</figcaption></figure>
+     <figure class="photo"><img src="assets/office_meeting.webp" alt="Tiga rekan melakukan koordinasi menggunakan laptop dan dokumen di kantor" loading="lazy"><figcaption><strong>Koordinasi dan pekerjaan administrasi</strong>Dokumentasi rekan-rekan yang bekerja bersama menggunakan perangkat, catatan, dan dokumen.</figcaption></figure>
+     <figure class="photo"><img src="assets/field_briefing.webp" alt="Tim berkumpul untuk pengarahan di area operasional" loading="lazy"><figcaption><strong>Pengarahan di lapangan</strong>Briefing dan komunikasi sebelum pekerjaan merupakan bagian dari disiplin serta keselamatan kerja.</figcaption></figure>
+     <figure class="photo"><img src="assets/team_2022.webp" alt="Tiga anggota tim Eramarindo dengan seragam kerja" loading="lazy"><figcaption><strong>Commitment · Excellent · Trusted</strong>Dokumentasi tim dengan pesan saling menghormati, saling percaya, dan saling peduli. Foto memuat penanda tahun 2022.</figcaption></figure>
+     <figure class="photo"><img src="assets/uniform_team.webp" alt="Kelompok rekan Eramarindo mengenakan seragam kerja" loading="lazy"><figcaption><strong>Identitas dan kebersamaan tim</strong>Keseragaman identitas mengingatkan pentingnya standar kerja, rasa memiliki, dan tanggung jawab bersama.</figcaption></figure>
+     <figure class="photo"><img src="assets/team_2025.webp" alt="Kolase pertemuan dan kebersamaan Eramarindo Corporation dan Group Company tahun 2025" loading="lazy"><figcaption><strong>Eramarindo Corp &amp; Group Company</strong>Kolase kebersamaan yang diberi keterangan tahun 2025.</figcaption></figure>
+     <figure class="photo"><img src="assets/collage_2025.webp" alt="Kolase dokumentasi Seroja Melati Putih dan kebersamaan Eramarindo" loading="lazy"><figcaption><strong>Seroja Melati Putih</strong>Kolase dokumentasi kebersamaan dan kegiatan bersama yang disampaikan sebagai bagian dari arsip Eramarindo.</figcaption></figure>
+     <figure class="photo"><img src="assets/operations_archive.webp" alt="Kolase dokumentasi pengalaman profesional, lapangan, dan kegiatan operasional" loading="lazy"><figcaption><strong>Arsip pengalaman lapangan</strong>Kolase menampilkan kegiatan lapangan, pertemuan, dan penanda tahun 2006–2008 pada beberapa foto. Arsip ini disajikan sebagai dokumentasi pengalaman profesional terdahulu, bukan sebagai kronologi lengkap kegiatan Eramarindo 2018–2026.</figcaption></figure>
+     <figure class="photo"><img src="assets/hse_2010.webp" alt="Dokumentasi penghargaan atau kegiatan keselamatan kerja dengan banner incident free dan tanggal 26 Juni 2010" loading="lazy"><figcaption><strong>Keselamatan sebagai tanggung jawab bersama</strong>Foto menampilkan kegiatan keselamatan kerja dan banner dengan penanda 26 Juni 2010. Keselamatan, pencegahan insiden, dan kepedulian terhadap pekerja tetap relevan sebagai nilai kerja.</figcaption></figure>
+     <figure class="photo"><img src="assets/maritime_2022.webp" alt="Kelompok pengunjung di pameran industri maritim 2022" loading="lazy"><figcaption><strong>Jejaring dan pembelajaran industri maritim</strong>Dokumentasi kunjungan pada kegiatan pameran maritim tahun 2022 sebagaimana terlihat pada latar foto.</figcaption></figure>
+     <figure class="photo wide"><img src="assets/family_2026_b.webp" alt="Foto bersama rekan dan keluarga di depan akuarium Bandar Djakarta" loading="lazy"><figcaption><strong>Kebersamaan keluarga dan rekan</strong>Dokumentasi kebersamaan di depan akuarium Bandar Djakarta; nama berkas menunjukkan tanggal 22 November 2026.</figcaption></figure>
+     <figure class="photo"><img src="assets/family_2026_a.webp" alt="Kebersamaan keluarga di depan akuarium" loading="lazy"><figcaption><strong>Waktu bersama keluarga</strong>Pengingat bahwa di balik pekerjaan dan tanggung jawab organisasi, keluarga dan kehidupan pribadi tetap perlu dihormati.</figcaption></figure>
+     <figure class="photo"><img src="assets/family_2026_mar.webp" alt="Foto keluarga dalam suasana santai" loading="lazy"><figcaption><strong>Dukungan keluarga</strong>Foto kebersamaan keluarga yang disertakan sebagai pengingat tentang dukungan, keseimbangan hidup, dan rasa syukur.</figcaption></figure>
+     <figure class="photo"><img src="assets/portrait_field.webp" alt="Ferdynand Marthing mengenakan helm keselamatan dan pakaian kerja" loading="lazy"><figcaption><strong>Pengalaman dan tanggung jawab lapangan</strong>Potret Ferdynand Marthing dalam perlengkapan kerja lapangan.</figcaption></figure>
+     <figure class="photo"><img src="assets/orchid.webp" alt="Bunga anggrek putih" loading="lazy"><figcaption><strong>White Orchid — lambang karakter</strong>Anggrek putih menjadi simbol filosofis tentang kemurnian hati, kehormatan, ketekunan, dan pertumbuhan.</figcaption></figure>
+    </div>
+    <div class="note">Sebelum e-book dipublikasikan secara terbuka, pastikan izin penggunaan foto telah diperoleh dari orang-orang yang dapat dikenali di dalam dokumentasi, terutama apabila foto menampilkan keluarga atau anak-anak.</div>
+   </section>
+
+   <section class="chapter" id="bab3">
+    <div class="kicker">Bab 03 · Landasan Firman</div>
+    <h2 class="chapter-title">Yesaya 61: Dipulihkan untuk Memulihkan</h2>
+    <p class="lead">Yesaya 61 berbicara tentang pengurapan Roh Tuhan, kabar baik, penghiburan, pemulihan, keadilan, dan pengharapan.</p>
+    <p>Dalam Lukas 4:16–21, Yesus membacakan bagian dari Yesaya 61 dan menyatakan penggenapan Firman tersebut dalam pelayanan-Nya. Karena itu, pusat utama pasal ini adalah karya dan misi Tuhan. Bagi Eramarindo, pesan-pesan moral dan spiritualnya dapat menjadi bahan perenungan untuk membentuk budaya kerja yang mengutamakan kebenaran dan pelayanan.</p>
+    <h3>Lima gerak pesan Yesaya 61</h3>
+    <ol class="numbered">
+     <li><strong>Membawa kabar baik — Yesaya 61:1.</strong><br>Organisasi seharusnya memberi manfaat dan membuka kesempatan, bukan menambah penderitaan atau merendahkan martabat manusia.</li>
+     <li><strong>Menghibur dan menguatkan — Yesaya 61:2–3.</strong><br>Dalam masa sulit, kita belajar mendampingi rekan, mengakui kelelahan, dan memberi ruang untuk pemulihan.</li>
+     <li><strong>Membangun kembali — Yesaya 61:4.</strong><br>Pemulihan menuntut kerja nyata: memperbaiki sistem, administrasi, kompetensi, tata kelola, dan hubungan kerja.</li>
+     <li><strong>Menegakkan kebenaran — Yesaya 61:7–8.</strong><br>Kejujuran dan keadilan tidak boleh dikorbankan demi keuntungan, kedekatan, jabatan, atau kepentingan sesaat.</li>
+     <li><strong>Hidup dalam pengharapan — Yesaya 61:10–11.</strong><br>Harapan kepada Tuhan berjalan bersama kesediaan bekerja, belajar, mengevaluasi, dan bertanggung jawab.</li>
+    </ol>
+    <div class="callout"><strong>Catatan iman:</strong> Yesaya 61 bukan jaminan bahwa setiap rencana bisnis pasti berhasil. Firman ini mengarahkan hati kepada karya pemulihan Tuhan dan mengingatkan kita untuk hidup benar, melayani, serta bertanggung jawab.</div>
+    <h3>Aplikasi bagi organisasi</h3>
+    <p>Jangan hanya berbicara tentang masa depan yang besar. Bangunlah fondasi yang benar dan dapat diperiksa. Jangan menggunakan nama Tuhan untuk membenarkan ambisi manusia. Setiap rencana harus diuji melalui kelayakan, hukum, risiko, kemampuan keuangan, kompetensi, dan manfaat sosial.</p>
+   </section>
+
+   <section class="chapter" id="bab4">
+    <div class="kicker">Bab 04 · Pembentukan Diri</div>
+    <h2 class="chapter-title">Tujuh Fondasi Karakter Insan Eramarindo</h2>
+    <div class="two-col">
+     <div class="value-card"><b>1 · FAITH — IMAN</b><p>Memelihara pengharapan kepada Tuhan, berdoa, dan mengambil keputusan dengan hikmat serta kerendahan hati. Acuan: Ibrani 11:1.</p></div>
+     <div class="value-card"><b>2 · INTEGRITY — INTEGRITAS</b><p>Menjaga kesatuan antara nilai, perkataan, dan tindakan. Tidak memanipulasi laporan atau menyalahgunakan kepercayaan. Acuan: Amsal 11:3.</p></div>
+     <div class="value-card"><b>3 · LOYALTY — KESETIAAN</b><p>Menjalankan tanggung jawab dengan konsisten. Kesetiaan juga berani mengingatkan ketika ada kesalahan. Acuan: Lukas 16:10.</p></div>
+     <div class="value-card"><b>4 · HUMILITY — KERENDAHAN HATI</b><p>Bersedia belajar, menerima koreksi, mengakui keterbatasan, dan menghargai kontribusi orang lain. Acuan: Filipi 2:3–4.</p></div>
+     <div class="value-card"><b>5 · BROTHERHOOD — PERSAUDARAAN</b><p>Saling menolong, menjaga komunikasi, menghentikan fitnah, dan menyelesaikan konflik secara dewasa. Acuan: Galatia 6:2.</p></div>
+     <div class="value-card"><b>6 · DISCIPLINE — DISIPLIN</b><p>Menjalankan SOP, menghormati waktu, menyelesaikan tugas, serta menjaga kualitas dan keselamatan pekerjaan. Acuan: Kolose 3:23.</p></div>
+     <div class="value-card"><b>7 · SERVICE — PELAYANAN</b><p>Menggunakan kemampuan untuk memberi manfaat dan melayani secara profesional. Acuan: Markus 10:45.</p></div>
+    </div>
+    <h3>White Orchid Corporate Character</h3>
+    <p><strong>White</strong> melambangkan kemurnian hati dan kejujuran. <strong>Orchid</strong> menjadi simbol kehormatan, ketekunan, dan pertumbuhan. Filosofi ini mengajak setiap insan menjaga kualitas batin dan tindakan, bukan sekadar penampilan organisasi.</p>
+    <figure class="photo wide"><img src="assets/logo.webp" alt="Identitas EmAP dengan anggrek putih" loading="lazy"><figcaption><strong>EmAP — White Orchid From The East</strong>Identitas visual perusahaan yang dipadukan dengan anggrek putih sebagai pengingat filosofi karakter.</figcaption></figure>
+   </section>
+
+   <section class="chapter" id="bab5">
+    <div class="kicker">Bab 05 · Persaudaraan</div>
+    <h2 class="chapter-title">Brotherhood: Berjuang Bersama, Bertumbuh Bersama</h2>
+    <p class="lead">Kita bukan hanya bekerja bersama. Kita membangun hubungan profesional yang dilandasi rasa hormat, kepercayaan, kepedulian, dan tanggung jawab.</p>
+    <p>Rekan-rekan yang berjalan bersama Eramarindo memiliki pengalaman dan kontribusi yang berbeda. Ada yang memberi tenaga, ada yang menyumbangkan pemikiran, ada yang menguatkan koordinasi, ada yang hadir ketika diperlukan, dan ada yang mendukung dari balik layar. Setiap kontribusi harus dinilai dengan adil, tanpa menganggap bahwa masa pengabdian otomatis membenarkan setiap tindakan.</p>
+    <h3>Enam sikap persaudaraan</h3>
+    <ol class="numbered">
+     <li>Menghargai setiap orang tanpa membedakan jabatan atau latar belakang.</li>
+     <li>Menyampaikan kritik dengan hormat dan berdasarkan fakta.</li>
+     <li>Tidak menyebarkan fitnah, prasangka, atau informasi yang belum terverifikasi.</li>
+     <li>Mendampingi rekan yang mengalami kesulitan tanpa mengambil alih tanggung jawab profesionalnya.</li>
+     <li>Menyelesaikan perbedaan melalui dialog, mekanisme yang jelas, dan keadilan.</li>
+     <li>Menghormati hak, keselamatan, kompensasi, waktu istirahat, dan kehidupan keluarga setiap pekerja.</li>
+    </ol>
+    <div class="scripture"><p>“Bertolong-tolonganlah menanggung bebanmu.”</p><small>Galatia 6:2 · Kutipan singkat</small></div>
+    <p>Brotherhood tidak berarti menutup-nutupi pelanggaran. Persaudaraan yang sehat melindungi manusia sekaligus menjaga kebenaran. Perusahaan perlu menyediakan saluran pengaduan yang aman, tidak memihak, dan melindungi pelapor beritikad baik dari pembalasan.</p>
+   </section>
+
+   <section class="chapter" id="bab6">
+    <div class="kicker">Bab 06 · Kepemimpinan</div>
+    <h2 class="chapter-title">Kepemimpinan adalah Amanah</h2>
+    <p>Jabatan bukan hak untuk memerintah tanpa batas. Jabatan membawa kewajiban untuk memberi teladan, membuat keputusan dengan dasar yang jelas, mendengar masukan, dan mempertanggungjawabkan kewenangan.</p>
+    <h3>Sepuluh prinsip kepemimpinan</h3>
+    <ol class="numbered">
+     <li>Menempatkan kebenaran di atas popularitas.</li>
+     <li>Memperlakukan orang secara adil dan tidak pilih kasih.</li>
+     <li>Mengakui kesalahan dan memperbaikinya.</li>
+     <li>Menetapkan tujuan yang realistis dan terukur.</li>
+     <li>Menjaga batas kewenangan dan mencegah konflik kepentingan.</li>
+     <li>Menghormati hak, keselamatan, dan martabat pekerja.</li>
+     <li>Mengembangkan kompetensi dan regenerasi kepemimpinan.</li>
+     <li>Memastikan keputusan penting terdokumentasi.</li>
+     <li>Menerima evaluasi dan pengawasan independen.</li>
+     <li>Memberi contoh melalui tindakan sehari-hari.</li>
+    </ol>
+    <div class="callout"><strong>Pengingat:</strong> Jangan meminta orang lain memiliki integritas apabila pemimpin sendiri belum memberikan teladan. Jangan menuntut kesetiaan sambil mengabaikan keadilan.</div>
+   </section>
+
+   <section class="chapter" id="bab7">
+    <div class="kicker">Bab 07 · Governance</div>
+    <h2 class="chapter-title">Integritas, Kepatuhan &amp; Tata Kelola</h2>
+    <p class="lead">Iman dan karakter harus tercermin dalam cara organisasi mengelola uang, aset, informasi, kewenangan, risiko, dan hubungan dengan masyarakat.</p>
+    <h3>Prinsip zero deviation</h3>
+    <p>Eramarindo perlu mencegah dan menangani secara tegas tindakan yang terbukti melanggar hukum, kebijakan, atau amanah organisasi. Proses pemeriksaan wajib objektif, terdokumentasi, proporsional, dan memberi kesempatan kepada pihak terkait untuk menjelaskan.</p>
+    <ul class="checklist">
+     <li>Menolak penipuan, penggelapan, pemalsuan, dan manipulasi data.</li>
+     <li>Mengungkapkan dan mengelola konflik kepentingan.</li>
+     <li>Melarang penyalahgunaan jabatan, aset, serta informasi rahasia.</li>
+     <li>Mencegah penyuapan dan gratifikasi yang dilarang.</li>
+     <li>Melindungi pekerja dari pelecehan, diskriminasi, dan intimidasi.</li>
+     <li>Menyediakan saluran pelaporan yang aman dan mekanisme tindak lanjut.</li>
+    </ul>
+    <h3>Financial integrity</h3>
+    <div class="two-col">
+     <div class="value-card"><b>LEGALITAS</b><p>Transaksi memiliki dasar hukum, tujuan usaha, dan pihak yang jelas.</p></div>
+     <div class="value-card"><b>OTORISASI</b><p>Persetujuan diberikan oleh pejabat sesuai matriks kewenangan.</p></div>
+     <div class="value-card"><b>DOKUMENTASI</b><p>Kontrak, invoice, bukti pembayaran, dan pencatatan tersimpan rapi.</p></div>
+     <div class="value-card"><b>PENGAWASAN</b><p>Rekonsiliasi, pemisahan tugas, audit, dan tindakan korektif dilaksanakan.</p></div>
+    </div>
+    <div class="scripture"><p>“Barangsiapa setia dalam perkara-perkara kecil, ia setia juga dalam perkara-perkara besar.”</p><small>Lukas 16:10 · Kutipan singkat</small></div>
+    <p>Prinsip kerja yang disarankan: <strong>No Document — No Approval; No Authorization — No Transaction; No Accountability — No Trust.</strong> Pengecualian keadaan darurat harus diatur tertulis dan ditinjau setelahnya.</p>
+   </section>
+
+   <section class="chapter" id="bab8">
+    <div class="kicker">Bab 08 · Budaya Organisasi</div>
+    <h2 class="chapter-title">Satu Standar, Satu Tanggung Jawab</h2>
+    <p>Doktrin <strong>One Gate — One Standard — One Command</strong> menjadi prinsip koordinasi organisasi. Doktrin ini harus diterapkan bersama mekanisme kontrol, kewenangan yang jelas, pengawasan independen, serta hak menyampaikan keberatan secara profesional.</p>
+    <div class="two-col">
+     <div class="value-card"><b>ONE GATE</b><p>Setiap pekerjaan melalui jalur koordinasi, administrasi, dan otorisasi yang ditetapkan.</p></div>
+     <div class="value-card"><b>ONE STANDARD</b><p>Setiap unit menerapkan standar integritas, mutu, keselamatan, kepatuhan, dan pelayanan.</p></div>
+     <div class="value-card"><b>ONE COMMAND</b><p>Keputusan operasional mengikuti struktur tanggung jawab yang terdokumentasi.</p></div>
+     <div class="value-card"><b>ONE RESPONSIBILITY</b><p>Setiap orang bertanggung jawab atas keputusan dan pekerjaan sesuai kewenangannya.</p></div>
+    </div>
+    <h3>4SBO — pengingat kebersamaan</h3>
+    <p>Sehati, Setia, Sabar, Semangat, Berdoa, dan Optimis. Enam kata ini menjadi pengingat internal untuk menjaga kesatuan hati, kesetiaan yang sehat, kesabaran, semangat, kehidupan doa, dan pengharapan.</p>
+    <h3>4T1B — proses penerapan nilai</h3>
+    <ol class="numbered">
+     <li><strong>Tetapkan:</strong> tentukan nilai dan standar yang hendak dijaga.</li>
+     <li><strong>Teguhkan:</strong> bangun pemahaman dan komitmen bersama.</li>
+     <li><strong>Tanamkan:</strong> hadirkan nilai dalam pembiasaan serta pembelajaran.</li>
+     <li><strong>Terapkan Berkelanjutan:</strong> ukur, evaluasi, koreksi, dan perbaiki secara berkala.</li>
+    </ol>
+    <h3>Integrasi lintas departemen</h3>
+    <div class="table-wrap"><table>
+     <thead><tr><th>Fungsi</th><th>Standar karakter dan tanggung jawab</th></tr></thead>
+     <tbody>
+      <tr><td>Direksi</td><td>Keteladanan, keputusan yang sah, dan akuntabilitas.</td></tr>
+      <tr><td>Finance &amp; Accounting</td><td>Kejujuran, ketepatan pencatatan, dokumentasi, dan kontrol.</td></tr>
+      <tr><td>Human Capital</td><td>Keadilan, penghormatan martabat, kompetensi, dan perlindungan pekerja.</td></tr>
+      <tr><td>Legal &amp; Compliance</td><td>Kepatuhan hukum, kontrak yang layak, dan pengelolaan risiko hukum.</td></tr>
+      <tr><td>Internal Audit &amp; Risk</td><td>Independensi, objektivitas, dan tindak lanjut temuan.</td></tr>
+      <tr><td>IT &amp; Digital</td><td>Keamanan informasi, kontrol akses, privasi, dan keandalan sistem.</td></tr>
+      <tr><td>SCM &amp; Procurement</td><td>Persaingan sehat, transparansi, dan pencegahan konflik kepentingan.</td></tr>
+      <tr><td>HSE &amp; Operations</td><td>Keselamatan, pencegahan insiden, disiplin, dan perlindungan aset.</td></tr>
+      <tr><td>Logistics &amp; Fleet</td><td>Ketepatan, perawatan, pencatatan, dan tanggung jawab operasional.</td></tr>
+      <tr><td>Business Development</td><td>Kelayakan usaha, kejujuran informasi, dan manfaat yang terukur.</td></tr>
+     </tbody>
+    </table></div>
+   </section>
+
+   <section class="chapter" id="bab9">
+    <div class="kicker">Bab 09 · Implementasi</div>
+    <h2 class="chapter-title">Komitmen Pembaruan 30 Hari</h2>
+    <p class="lead">Perubahan karakter perlu diterjemahkan menjadi kebiasaan yang dapat diamati dan dievaluasi.</p>
+    <h3>Minggu I — Pembersihan hati</h3>
+    <p>Melakukan refleksi pribadi, mengakui kesalahan, menghentikan kebiasaan negatif, dan memperkuat kehidupan doa.</p>
+    <h3>Minggu II — Pemulihan persaudaraan</h3>
+    <p>Memperbaiki komunikasi, menyelesaikan perbedaan, menghindari fitnah, dan membangun hubungan kerja yang sehat.</p>
+    <h3>Minggu III — Pemantapan integritas</h3>
+    <p>Meninjau dokumen, transaksi, kewenangan, kepatuhan, dan potensi konflik kepentingan; membuat tindakan korektif apabila diperlukan.</p>
+    <h3>Minggu IV — Persiapan masa depan</h3>
+    <p>Menetapkan target realistis, penanggung jawab, kebutuhan sumber daya, indikator keberhasilan, dan mekanisme evaluasi.</p>
+    <h3>Sepuluh pertanyaan introspeksi</h3>
+    <ol class="numbered">
+     <li>Apakah saya menjaga kejujuran dalam setiap keadaan?</li>
+     <li>Apakah saya bekerja dengan tulus sekaligus profesional?</li>
+     <li>Apakah perkataan saya membangun atau merusak persaudaraan?</li>
+     <li>Apakah saya menjalankan tanggung jawab sesuai amanah?</li>
+     <li>Apakah saya berani mengakui dan memperbaiki kesalahan?</li>
+     <li>Apakah saya menghargai kontribusi rekan seperjalanan?</li>
+     <li>Apakah saya menjaga aset, waktu, informasi, dan kepercayaan?</li>
+     <li>Apakah kompetensi saya sesuai dengan tanggung jawab?</li>
+     <li>Apakah keberadaan saya membawa manfaat bagi orang lain?</li>
+     <li>Dapatkah tindakan dan keputusan saya dipertanggungjawabkan?</li>
+    </ol>
+    <h3>Indikator organisasi</h3>
+    <ul class="checklist">
+     <li>Sosialisasi kode etik dan standar perilaku terlaksana.</li>
+     <li>Pelatihan integritas dan kepatuhan tercatat.</li>
+     <li>Temuan audit dan tindakan korektif dipantau.</li>
+     <li>Transaksi dan otorisasi memiliki dokumentasi memadai.</li>
+     <li>Pengaduan ditangani sesuai prosedur.</li>
+     <li>Evaluasi keselamatan dan pengembangan kompetensi dilakukan.</li>
+    </ul>
+    <div class="note">Indikator organisasi tidak boleh mengukur kesalehan atau intensitas ibadah seseorang. Penilaian kerja harus berfokus pada perilaku profesional, integritas, kepatuhan, kompetensi, dan tanggung jawab; kegiatan keagamaan bersifat sukarela dan menghormati keyakinan setiap orang.</div>
+   </section>
+
+   <section class="chapter" id="bab10">
+    <div class="kicker">Bab 10 · Pernyataan Komitmen</div>
+    <h2 class="chapter-title">Deklarasi &amp; Doa Keluarga Besar Eramarindo</h2>
+    <h3>Deklarasi insan Eramarindo</h3>
+    <p>Kami bersyukur atas setiap proses dan pengalaman yang telah kami lalui. Kami menghormati kontribusi setiap rekan yang telah mengambil bagian dengan ketulusan dan tanggung jawab.</p>
+    <p>Kami tidak akan menjadikan masa lalu sebagai alasan untuk saling menyalahkan. Kami akan menjadikannya sebagai pelajaran untuk memperbaiki diri dan organisasi.</p>
+    <p>Kami memilih kejujuran daripada manipulasi; integritas daripada keuntungan sesaat; persaudaraan daripada permusuhan; tanggung jawab daripada saling melempar kesalahan; dan kerendahan hati daripada kesombongan.</p>
+    <p>Kami akan membangun masa depan dengan rencana yang layak, kemampuan yang nyata, tata kelola yang sehat, kepatuhan hukum, dan perhatian terhadap martabat manusia.</p>
+    <div class="prayer">
+     <h3 style="margin-top:0">Doa untuk Eramarindo</h3>
+     <p>Bapa di Surga, Tuhan yang penuh kasih dan setia, kami mengucap syukur atas setiap perjalanan, pengalaman, dan kesempatan yang telah kami terima.</p>
+     <p>Engkau mengetahui setiap perjuangan, air mata, pengorbanan, doa, dan harapan yang tersimpan dalam hati kami. Apabila terdapat kesalahan dalam pikiran, perkataan, keputusan, maupun tindakan kami, berikanlah keberanian untuk mengakuinya, memperbaikinya, dan berjalan kembali dalam kebenaran.</p>
+     <p>Tanamkanlah hati yang bersih, pikiran yang jernih, semangat yang teguh, serta integritas yang tidak mudah digoyahkan oleh keadaan dan kepentingan. Kuatkan rekan-rekan yang sedang menghadapi kesulitan, hiburlah mereka yang berdukacita, dan berikan hikmat kepada setiap pemimpin.</p>
+     <p>Ajarlah kami untuk tidak saling meninggalkan, tidak saling menjatuhkan, dan tidak mengkhianati kepercayaan. Tolong kami menghormati sesama, melaksanakan amanah, serta bekerja dengan benar.</p>
+     <p>Kiranya setiap usaha yang kami jalankan memberikan manfaat bagi manusia dan masyarakat. Kami menyerahkan masa depan ke dalam tangan-Mu dan memohon agar setiap langkah tetap dipimpin oleh kebenaran.</p>
+     <p>Dalam nama Tuhan Yesus Kristus kami berdoa. Amin.</p>
+    </div>
+    <div class="signature">
+     <b>ONE FAITH · ONE INTEGRITY · ONE RESPONSIBILITY</b>
+     <p style="margin:10px 0 0;font-size:14px;color:#687486">ERAMARINDO CORPORATION</p>
+     <p style="font-style:italic;margin:8px 0 0">Dipulihkan untuk Memulihkan. Dibentuk untuk Melayani. Dipercaya untuk Menjaga Amanah.</p>
+    </div>
+   </section>
+
+   <section class="chapter" id="catatan">
+    <div class="kicker">Informasi Edisi</div>
+    <h2 class="chapter-title">Catatan Dokumentasi &amp; Penggunaan</h2>
+    <p><strong>Judul:</strong> ERAMARINDO — The Journey of Faith, Integrity &amp; Brotherhood</p>
+    <p><strong>Subjudul:</strong> Spiritual &amp; Corporate Character Foundation — Official Master Book, Edisi Digital 1.0</p>
+    <p><strong>Landasan refleksi:</strong> Yesaya 61; Lukas 4:16–21 dan ayat-ayat pendukung yang dirujuk per bab.</p>
+    <p><strong>Rentang refleksi:</strong> 2018–2026.</p>
+    <p><strong>Pemilik materi:</strong> Eramarindo Corporation.</p>
+    <p><strong>Status:</strong> Draft publikasi internal untuk ditelaah dan disetujui manajemen.</p>
+    <h3>Prinsip penggunaan dokumentasi</h3>
+    <p>Foto disertakan berdasarkan berkas yang diberikan untuk penyusunan e-book ini. Identitas atau peran orang-orang selain yang secara eksplisit disebut tidak ditafsirkan. Keterangan yang tidak dapat dipastikan dibiarkan umum. Sebelum publikasi eksternal, lakukan pemeriksaan izin foto, ketepatan nama, tanggal, jabatan, logo, dan status penggunaan merek.</p>
+    <p>Materi ini merupakan dokumen refleksi spiritual dan budaya organisasi. Ia tidak menggantikan anggaran dasar, peraturan perusahaan, perjanjian kerja, kode etik, kebijakan kepatuhan, maupun nasihat hukum profesional.</p>
+    <div class="callout"><strong>Pesan penutup:</strong> Masa depan yang baik dibangun dengan hati yang benar, pekerjaan yang benar, dan cara yang benar. Kita boleh memiliki cita-cita besar, tetapi setiap langkah harus dijalankan dengan kerendahan hati, kompetensi, integritas, dan tanggung jawab.</div>
+    <div class="signature"><b>ONE GATE — ONE STANDARD — ONE COMMAND</b><p style="margin:9px 0 0;font-style:italic">Building People. Upholding Integrity. Creating Lasting Impact.</p></div>
+   </section>
+  </article>
+ </main>
+</div>
+
+<footer class="footer">
+ <strong>ERAMARINDO CORPORATION</strong>
+ <p>SPIRITUAL &amp; CORPORATE CHARACTER FOUNDATION · EDISI DIGITAL 1.0 · 2026</p>
+ <p>One Faith — One Integrity — One Responsibility</p>
+ <a class="backtop" href="#top">Kembali ke atas ↑</a>
+</footer>
+
+<script>
+(function(){
+ const tocSearch=document.getElementById('toc-search');
+ const toc=document.getElementById('toc');
+ if(tocSearch&&toc){tocSearch.addEventListener('input',function(){
+   const q=this.value.toLowerCase().trim();
+   toc.querySelectorAll('li').forEach(li=>{li.style.display=li.textContent.toLowerCase().includes(q)?'':'none';});
+ });}
+ let size=17;
+ document.getElementById('larger').addEventListener('click',()=>{size=Math.min(22,size+1);document.documentElement.style.setProperty('--body',size+'px');});
+ document.getElementById('smaller').addEventListener('click',()=>{size=Math.max(14,size-1);document.documentElement.style.setProperty('--body',size+'px');});
+ document.getElementById('night').addEventListener('click',function(){
+   document.body.classList.toggle('night');this.textContent=document.body.classList.contains('night')?'Mode terang':'Mode malam';
+ });
+ const sections=[...document.querySelectorAll('.chapter')];
+ const links=[...document.querySelectorAll('.toc a')];
+ if('IntersectionObserver' in window){
+   const observer=new IntersectionObserver(entries=>{
+     entries.forEach(entry=>{if(entry.isIntersecting){links.forEach(a=>a.classList.toggle('active',a.getAttribute('href')==='#'+entry.target.id));}});
+   },{rootMargin:'-20% 0px -70% 0px'});
+   sections.forEach(s=>observer.observe(s));
+ }
+})();
+</script>
+</body>
+</html>
